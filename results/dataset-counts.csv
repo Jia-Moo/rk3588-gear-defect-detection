@@ -1,0 +1,13 @@
+数据集,分组,图像数,工件编号数,gear,missing_tooth,surface_pit,contamination
+collection_20261101_v1,train,102,12,102,27,33,27
+collection_20261101_v1,val,25,4,25,7,6,6
+collection_20261101_v1,test,26,4,26,7,6,7
+collection_20261102_v2,train,198,24,198,75,33,51
+collection_20261102_v2,val,57,8,57,23,6,14
+collection_20261102_v2,test,57,8,57,23,6,15
+collection_20261102_v3_reviewed,train,198,24,198,75,25,51
+collection_20261102_v3_reviewed,val,57,8,57,23,6,14
+collection_20261102_v3_reviewed,test,57,8,57,23,6,15
+collection_20261102_v4_shapes,train,198,24,198,75,25,51
+collection_20261102_v4_shapes,val,57,8,57,23,6,14
+collection_20261102_v4_shapes,test,57,8,57,23,6,15

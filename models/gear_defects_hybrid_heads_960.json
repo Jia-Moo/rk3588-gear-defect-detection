@@ -1,0 +1,31 @@
+{
+  "schema": "gearvision-rknn-heads-v1",
+  "classes": [
+    "gear",
+    "missing_tooth",
+    "surface_pit",
+    "contamination"
+  ],
+  "imgsz": 960,
+  "strides": [
+    8,
+    16,
+    32
+  ],
+  "reg_max": 16,
+  "input": "RGB_uint8_NHWC",
+  "normalization": "divide_255_in_rknn",
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "geometry_profile": "flank_v6",
+  "precision": "INT8 + FP16 attention and heads",
+  "source_weights": "gear_defects_selected_20261102.pt",
+  "source_sha256": "c86dfefc0d31ea13e38162d622b9ef7013ea001d1a4086e2d7d5ed0b0af9d2a3",
+  "onnx_sha256": "4e0e9eb63f831727e0fc0b8edd3776e7d25431db8830d6112073f27d85e55a91",
+  "rknn_sha256": "5278f35a1cd5e4a285982801fe78079f2f7406b95ebfbf31a1c7e8424d9a4211",
+  "toolkit_version": "2.2.0",
+  "calibration_manifest_sha256": "897e671a09aa05b41b9e5b6d889e9ab622b321ec3a1051a53f07899078ff91af",
+  "calibration_count": 96,
+  "high_precision_head_tensors": 51,
+  "original_source_sha256": "5273e85564c71d80cc83a53cbd08d647f88191bc0ffa3285cc1f8e0080af1831"
+}

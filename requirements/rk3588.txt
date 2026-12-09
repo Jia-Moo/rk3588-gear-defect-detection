@@ -1,0 +1,9 @@
+# Debian 12 ARM64 / Python 3.11；配合板上系统 python3-rknnlite2=2.2.0。
+# 使用 --system-site-packages 的独立环境，不覆盖系统 RKNN Runtime。
+numpy==1.26.4
+opencv-python==4.11.0.86
+PySide6==6.8.0.2
+Pillow==11.3.0
+PyYAML>=6,<7
+numba==0.61.2
+onnxruntime==1.20.1

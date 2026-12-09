@@ -1,0 +1,181 @@
+{
+  "validation_library": "trimesh 5.2.0",
+  "note": "Synthetic classification checks only; all numerical errors are recorded without claiming physical print or camera accuracy.",
+  "models": [
+    {
+      "file": "gear_normal_60mm.stl",
+      "design_diameter_mm": 60.0,
+      "dimensions_mm": [
+        60.0,
+        60.0,
+        5.0
+      ],
+      "triangles": 12080,
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "nondegenerate_triangles": true,
+      "euler_number": 2,
+      "synthetic_measurements": [
+        {
+          "raw_px_per_mm": 2.5,
+          "diameter_mm": 59.75450964407997,
+          "error_vs_design_mm": -0.2454903559200332,
+          "dimension_status": "PASS"
+        },
+        {
+          "raw_px_per_mm": 5.0,
+          "diameter_mm": 59.935319183952245,
+          "error_vs_design_mm": -0.06468081604775477,
+          "dimension_status": "PASS"
+        },
+        {
+          "raw_px_per_mm": 7.5,
+          "diameter_mm": 59.98621999799649,
+          "error_vs_design_mm": -0.013780002003507263,
+          "dimension_status": "PASS"
+        }
+      ]
+    },
+    {
+      "file": "gear_oversize_62mm.stl",
+      "design_diameter_mm": 62.0,
+      "dimensions_mm": [
+        62.0,
+        62.0,
+        5.0
+      ],
+      "triangles": 12080,
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "nondegenerate_triangles": true,
+      "euler_number": 2,
+      "synthetic_measurements": [
+        {
+          "raw_px_per_mm": 2.5,
+          "diameter_mm": 61.633898455839585,
+          "error_vs_design_mm": -0.36610154416041496,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 5.0,
+          "diameter_mm": 61.922289796300824,
+          "error_vs_design_mm": -0.07771020369917636,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 7.5,
+          "diameter_mm": 61.91692346818198,
+          "error_vs_design_mm": -0.08307653181802266,
+          "dimension_status": "NG"
+        }
+      ]
+    },
+    {
+      "file": "gear_undersize_58mm.stl",
+      "design_diameter_mm": 58.0,
+      "dimensions_mm": [
+        58.0,
+        58.0,
+        5.0
+      ],
+      "triangles": 12080,
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "nondegenerate_triangles": true,
+      "euler_number": 2,
+      "synthetic_measurements": [
+        {
+          "raw_px_per_mm": 2.5,
+          "diameter_mm": 57.67459557169814,
+          "error_vs_design_mm": -0.3254044283018587,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 5.0,
+          "diameter_mm": 57.921391162087005,
+          "error_vs_design_mm": -0.078608837912995,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 7.5,
+          "diameter_mm": 57.91397057512808,
+          "error_vs_design_mm": -0.08602942487191712,
+          "dimension_status": "NG"
+        }
+      ]
+    },
+    {
+      "file": "gear_oversize_65mm.stl",
+      "design_diameter_mm": 65.0,
+      "dimensions_mm": [
+        65.0,
+        65.0,
+        5.0
+      ],
+      "triangles": 12080,
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "nondegenerate_triangles": true,
+      "euler_number": 2,
+      "synthetic_measurements": [
+        {
+          "raw_px_per_mm": 2.5,
+          "diameter_mm": 64.74058248428064,
+          "error_vs_design_mm": -0.2594175157193632,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 5.0,
+          "diameter_mm": 64.87422137472679,
+          "error_vs_design_mm": -0.12577862527321315,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 7.5,
+          "diameter_mm": 64.96818714529687,
+          "error_vs_design_mm": -0.03181285470313355,
+          "dimension_status": "NG"
+        }
+      ]
+    },
+    {
+      "file": "gear_undersize_55mm.stl",
+      "design_diameter_mm": 55.0,
+      "dimensions_mm": [
+        55.0,
+        55.0,
+        5.0
+      ],
+      "triangles": 12080,
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "nondegenerate_triangles": true,
+      "euler_number": 2,
+      "synthetic_measurements": [
+        {
+          "raw_px_per_mm": 2.5,
+          "diameter_mm": 54.88702614547876,
+          "error_vs_design_mm": -0.11297385452124331,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 5.0,
+          "diameter_mm": 54.81202181009143,
+          "error_vs_design_mm": -0.18797818990856996,
+          "dimension_status": "NG"
+        },
+        {
+          "raw_px_per_mm": 7.5,
+          "diameter_mm": 54.93630803870047,
+          "error_vs_design_mm": -0.0636919612995328,
+          "dimension_status": "NG"
+        }
+      ]
+    }
+  ]
+}

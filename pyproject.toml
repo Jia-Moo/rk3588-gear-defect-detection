@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gearvision"
+version = "0.1.0"
+description = "齿轮采集、标注与视觉检测课程实验平台"
+requires-python = ">=3.11,<3.13"
+dependencies = ["PySide6>=6.7,<6.9", "opencv-python>=4.10,<4.12", "numpy>=1.26,<2", "Pillow>=10.4,<12", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+training = ["ultralytics==8.3.253", "torch==2.7.1", "torchvision==0.22.1"]
+dev = ["pytest>=8,<9", "pytest-qt>=4.4,<5"]
+performance = ["numba==0.61.2"]
+
+[project.scripts]
+gearvision = "app.main:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+"app.calibration" = ["native_apriltag/*.cpp", "native_apriltag/*.hpp", "native_apriltag/*.txt", "native_apriltag/*.md", "native_apriltag/*.sh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"

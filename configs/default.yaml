@@ -1,0 +1,21 @@
+# 中文配置说明，字段与路径使用英文。重启后读取；界面可继续调整。
+camera:
+  index: 0
+  resolution: '1280×720'
+  fps: 30
+measurement:
+  nominal_diameter_mm: 60.0
+  tolerance_mm: 0.5
+inference:
+  confidence: 0.25
+  defect_threshold: 0.40
+  device: '0'
+  weights: models/gear_defects_selected_20261102.pt
+  geometry_profile: flank_v6
+training:
+  model: yolo11n.pt
+  epochs: 100
+  batch: 16
+  imgsz: 640
+  lr0: 0.01
+  device: '0'

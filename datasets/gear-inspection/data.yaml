@@ -1,0 +1,8 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: gear
+  1: missing_tooth
+  2: surface_pit
+  3: contamination

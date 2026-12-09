@@ -1,0 +1,54 @@
+{
+  "validation_library": "trimesh 5.2.0",
+  "note": "Independent validation of exported STL files; synthetic contour checks do not demonstrate physical print or camera accuracy.",
+  "models": [
+    {
+      "file": "gear_normal_60mm.stl",
+      "dimensions_mm": [
+        60.0,
+        60.0,
+        5.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "positive_volume": true,
+      "euler_number": 2,
+      "radial_teeth": 20,
+      "synthetic_contour_measurement_mm": 59.93284596514933,
+      "synthetic_dimension_status": "PASS"
+    },
+    {
+      "file": "gear_oversize_62mm.stl",
+      "dimensions_mm": [
+        62.0,
+        62.0,
+        5.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "positive_volume": true,
+      "euler_number": 2,
+      "radial_teeth": 20,
+      "synthetic_contour_measurement_mm": 61.9354640297433,
+      "synthetic_dimension_status": "NG"
+    },
+    {
+      "file": "gear_undersize_58mm.stl",
+      "dimensions_mm": [
+        58.0,
+        58.0,
+        5.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "single_body": true,
+      "positive_volume": true,
+      "euler_number": 2,
+      "radial_teeth": 20,
+      "synthetic_contour_measurement_mm": 57.949182636688874,
+      "synthetic_dimension_status": "NG"
+    }
+  ]
+}

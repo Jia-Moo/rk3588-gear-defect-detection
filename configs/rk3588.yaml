@@ -1,0 +1,20 @@
+camera:
+  index: 1
+  resolution: 1920×1080
+  fps: 30
+measurement:
+  nominal_diameter_mm: 60.0
+  tolerance_mm: 0.5
+inference:
+  confidence: 0.25
+  defect_threshold: 0.3
+  device: npu
+  weights: models/gear_defects_crop_int8_normal_640.rknn
+  geometry_profile: flank_v6
+training:
+  model: yolo11n.pt
+  epochs: 100
+  batch: 16
+  imgsz: 640
+  lr0: 0.01
+  device: '0'

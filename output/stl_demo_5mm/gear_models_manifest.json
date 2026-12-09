@@ -1,0 +1,120 @@
+{
+  "units": "mm",
+  "purpose": "GearVision visual outside-diameter inspection specimens",
+  "nominal_diameter_mm": 60.0,
+  "tolerance_mm": 0.5,
+  "height_mm": 5.0,
+  "teeth": 20,
+  "center_bore_mm": 0,
+  "reference": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html",
+  "models": [
+    {
+      "file": "gear_normal_60mm.stl",
+      "label": "正常大小",
+      "outer_diameter_mm": 60.0,
+      "deviation_mm": 0,
+      "expected_dimension_status": "PASS",
+      "module_mm": 2.727272727272727,
+      "pitch_diameter_mm": 54.54545454545454,
+      "base_diameter_mm": 51.255961133776815,
+      "root_diameter_mm": 47.72727272727273,
+      "pressure_angle_deg": 20.0,
+      "root_transition": "straight relief, not generated cutter trochoid",
+      "watertight": true,
+      "consistent_winding": true,
+      "euler_number": 2,
+      "triangles": 12080,
+      "volume_mm3": 11437.249713815814,
+      "bounds_mm": [
+        [
+          -30.0,
+          -30.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          5.0
+        ]
+      ],
+      "dimensions_mm": [
+        60.0,
+        60.0,
+        5.0
+      ],
+      "sha256": "0231e5cc07c88bf90e9c521fc6da4451d06dcbd6979f5425e44c79b04d29ee08"
+    },
+    {
+      "file": "gear_oversize_65mm.stl",
+      "label": "偏大",
+      "outer_diameter_mm": 65.0,
+      "deviation_mm": 5.0,
+      "expected_dimension_status": "NG",
+      "module_mm": 2.9545454545454546,
+      "pitch_diameter_mm": 59.09090909090909,
+      "base_diameter_mm": 55.52729122825823,
+      "root_diameter_mm": 51.70454545454545,
+      "pressure_angle_deg": 20.0,
+      "root_transition": "straight relief, not generated cutter trochoid",
+      "watertight": true,
+      "consistent_winding": true,
+      "euler_number": 2,
+      "triangles": 12080,
+      "volume_mm3": 13422.883344686614,
+      "bounds_mm": [
+        [
+          -32.5,
+          -32.5,
+          0.0
+        ],
+        [
+          32.5,
+          32.5,
+          5.0
+        ]
+      ],
+      "dimensions_mm": [
+        65.0,
+        65.0,
+        5.0
+      ],
+      "sha256": "4da9e844b6d5dcd2fad5a60e3ad0a7cb66123e26425656529afd0fd247870ec1"
+    },
+    {
+      "file": "gear_undersize_55mm.stl",
+      "label": "偏小",
+      "outer_diameter_mm": 55.0,
+      "deviation_mm": -5.0,
+      "expected_dimension_status": "NG",
+      "module_mm": 2.5,
+      "pitch_diameter_mm": 50.0,
+      "base_diameter_mm": 46.98463103929542,
+      "root_diameter_mm": 43.75,
+      "pressure_angle_deg": 20.0,
+      "root_transition": "straight relief, not generated cutter trochoid",
+      "watertight": true,
+      "consistent_winding": true,
+      "euler_number": 2,
+      "triangles": 12080,
+      "volume_mm3": 9610.466773414682,
+      "bounds_mm": [
+        [
+          -27.5,
+          -27.5,
+          0.0
+        ],
+        [
+          27.5,
+          27.5,
+          5.0
+        ]
+      ],
+      "dimensions_mm": [
+        55.0,
+        55.0,
+        5.0
+      ],
+      "sha256": "695d780d28de07577ebb9bd6075b2e0b1bfa4964b61701e015174a13287bda92"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "weights": "models/gear_rotation_v2.pt",
+  "sha256": "e5afb4e18f6f02e45d5789a36bb46723e1c95705e32150066c53d01eb81d848f",
+  "training_run": "runs/rotation_v2_balanced/gear_whole_rotation_v2",
+  "profile": "whole_gear_v2",
+  "postprocessing": "contour-v5",
+  "confidence": 0.25,
+  "ng_threshold": 0.4,
+  "previous_weights": "runs/gear_train/weights/best.pt",
+  "scope": "Validation and validation-transform comparison; not fresh independent test.",
+  "postprocessing_report": "runs/tooth_v5/边角闪动修正报告.md",
+  "rotation_review": "same-frame fixed90and270 both >= actual NG threshold; no extra boxes",
+  "original_sha256": "f3756987a82c0aa3e97a4f61f988ae8561ccb1be509c55dcd88d37c7baf12978"
+}

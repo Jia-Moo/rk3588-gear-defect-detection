@@ -1,0 +1,9 @@
+{
+  "name": "v5_anchored",
+  "source": "runs/pit_recovery_20261102_v5/train_anchored/weights/best.pt",
+  "sha256": "c86dfefc0d31ea13e38162d622b9ef7013ea001d1a4086e2d7d5ed0b0af9d2a3",
+  "deployed": true,
+  "geometry_profile": "flank_v6",
+  "formal_weights": "models/gear_defects_selected_20261102.pt",
+  "original_sha256": "5273e85564c71d80cc83a53cbd08d647f88191bc0ffa3285cc1f8e0080af1831"
+}

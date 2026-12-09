@@ -1,0 +1,13 @@
+训练任务,数据集,训练图,验证图,测试图,计划轮数,记录轮数,末轮,记录状态,末轮累计秒,图像尺寸,batch,优化器,lr0配置,设备,初始权重,末轮验证mAP50,末轮验证mAP50-95,最高单轮验证mAP50-95
+annotation_reaudit_20261102_v3/gear_full_retrain_v3,collection_20261102_v3_reviewed,198,57,57,100,100,100,记录达到计划,666.7,960,8,AdamW,0.001,0,yolo11n.pt,0.99383,0.73749,0.75424
+collection_review_20261102_v2/gear_round2_v3,collection_20261102_v2,198,57,57,100,100,100,记录达到计划,1943.45,960,8,AdamW,0.0001,0,runs/collection_review_20261102_v2/starting_model.pt,0.90022,0.69801,0.72072
+defect_plan_20261102_v4/train_polygon,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,644.066,960,8,AdamW,0.001,0,yolo11n.pt,0.9784,0.70493,0.75318
+defect_plan_20261102_v4/train_quarter,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,617.73,960,8,AdamW,0.001,0,yolo11n.pt,0.995,0.76052,0.77874
+gear_train,collection_20261101_v1,102,25,26,100,100,100,记录达到计划,1691.86,960,8,AdamW,0.001,0,yolo11n.pt,0.995,0.66506,0.69595
+independent_heads_20261102_v6/train_specialists,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,540.738,960,8,AdamW,0.0002,0,runs/defect_plan_20261102_v4/train_polygon/weights/best.pt,0.98793,0.73769,0.76277
+pit_recovery_20261102_v5/train_anchored,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,542.058,960,8,AdamW,0.0002,0,runs/defect_plan_20261102_v4/train_polygon/weights/best.pt,0.98793,0.765,0.77526
+pit_recovery_20261102_v5/train_phase,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,565.501,960,8,AdamW,0.0002,0,runs/defect_plan_20261102_v4/train_polygon/weights/best.pt,0.98793,0.75086,0.77928
+pit_recovery_20261102_v5/train_preserve,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,532.918,960,8,AdamW,0.0002,0,runs/defect_plan_20261102_v4/train_polygon/weights/best.pt,0.9863,0.74295,0.7741
+pit_recovery_20261102_v5/train_scratch,collection_20261102_v4_shapes,198,57,57,100,100,100,记录达到计划,633.563,960,8,AdamW,0.001,0,yolo11n.pt,0.99267,0.70741,0.73684
+rotation_v2/gear_whole_rotation_v2,collection_20261101_v1,102,25,26,100,31,31,日志止于计划轮数之前,734.837,960,8,AdamW,0.0003,0,runs/gear_train/weights/best.pt,0.7764,0.52865,0.62463
+rotation_v2_balanced/gear_whole_rotation_v2,collection_20261101_v1,102,25,26,100,37,37,日志止于计划轮数之前,632.891,960,8,AdamW,0.0001,0,runs/gear_train/weights/best.pt,0.90906,0.58275,0.70595

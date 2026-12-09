@@ -1,0 +1,85 @@
+{
+  "file": "frame.png",
+  "raw": [
+    {
+      "class_id": 0,
+      "x1": 16.034923553466797,
+      "y1": 208.10340881347656,
+      "x2": 240.3507843017578,
+      "y2": 432.8710021972656,
+      "confidence": 0.9890241622924805,
+      "source": "yolo_suggestion",
+      "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+    },
+    {
+      "class_id": 1,
+      "x1": 193.37330627441406,
+      "y1": 321.2806091308594,
+      "x2": 243.98904418945312,
+      "y2": 368.1898193359375,
+      "confidence": 0.6895226836204529,
+      "source": "yolo_suggestion",
+      "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+    },
+    {
+      "class_id": 0,
+      "x1": 74.73834991455078,
+      "y1": 0.0,
+      "x2": 444.0,
+      "y2": 312.5672912597656,
+      "confidence": 0.580811619758606,
+      "source": "yolo_suggestion",
+      "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+    },
+    {
+      "class_id": 1,
+      "x1": 187.7029571533203,
+      "y1": 327.2612609863281,
+      "x2": 241.92335510253906,
+      "y2": 379.3988952636719,
+      "confidence": 0.3206457197666168,
+      "source": "yolo_suggestion",
+      "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+    }
+  ],
+  "physical": [
+    18,
+    211,
+    221,
+    221
+  ],
+  "ratios": [
+    [
+      {
+        "class_id": 0,
+        "x1": 16.034923553466797,
+        "y1": 208.10340881347656,
+        "x2": 240.3507843017578,
+        "y2": 432.8710021972656,
+        "confidence": 0.9890241622924805,
+        "source": "yolo_suggestion",
+        "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+      },
+      [
+        0.9687035011482733,
+        1.0
+      ]
+    ],
+    [
+      {
+        "class_id": 0,
+        "x1": 74.73834991455078,
+        "y1": 0.0,
+        "x2": 444.0,
+        "y2": 312.5672912597656,
+        "confidence": 0.580811619758606,
+        "source": "yolo_suggestion",
+        "model_version": "gear_rotation_v2.pt:f3756987a82c:contour-v4"
+      },
+      [
+        0.11305059092655792,
+        0.34159027982716417
+      ]
+    ]
+  ]
+}

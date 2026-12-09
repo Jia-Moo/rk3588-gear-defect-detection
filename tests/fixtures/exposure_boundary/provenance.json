@@ -1,0 +1,17 @@
+{
+  "description": "DCXIN 1920x1080 YUY2；黑底同一蓝色齿轮，不同曝光的未加标记校正 ROI；4 px/mm，横纵核验100.8mm，高度5.2mm。只核验同一实体的曝光不变性，不把实物参考尺寸输入算法。",
+  "images": {
+    "bright.png": {
+      "source": "runs\\verification\\exposure_controlled_20261030_011605\\00_exposure_-6\\roi_0000.png",
+      "sha256": "cfc8d0e46ce36f7eaff4b64c2835320df8f0941aaba13b51c0962bdd9aa7c466"
+    },
+    "dim.png": {
+      "source": "runs\\verification\\exposure_controlled_20261030_011605\\01_exposure_-7\\roi_0000.png",
+      "sha256": "8f033a8e80678e2ed7bae04c84dddb8b24a004bded9c215d31436c63c8099733"
+    },
+    "dim_later.png": {
+      "source": "runs\\verification\\exposure_controlled_20261030_011605\\01_exposure_-7\\roi_0100.png",
+      "sha256": "0683fe27618041d34a72e652f434b4604b7e12f0259979e112da5b2bf0b243fd"
+    }
+  }
+}
